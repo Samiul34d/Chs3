@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chopinagar High School - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Chopinagar High School</h1>
+    <p>Excellence in Education Since 1967</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="contact.html">Contact</a>
+
+    <span class="menu-dot" onclick="toggleMenu()">☰</span>
+    <div class="dropdown" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section>
+    <h2>Welcome</h2>
+    <p>Chopinagar High School is dedicated to building bright futures through quality education and modern curriculum.</p>
+    <div class="cards">
+        <div class="card">Quality Education</div>
+        <div class="card">Experienced Teachers</div>
+        <div class="card">Modern Curriculum</div>
+    </div>
+</section>
+
+<section>
+    <h2>Highlights</h2>
+    <div class="cards">
+        <div class="card">Laboratories</div>
+        <div class="card">Library</div>
+        <div class="card">Sports & Physical Education</div>
+        <div class="card">Cultural Programs</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Chopinagar High School</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    if(menu.style.display === 'flex'){
+        menu.style.display = 'none';
+    } else {
+        menu.style.display = 'flex';
+    }
+}
+</script>
+
+</body>
+</html>

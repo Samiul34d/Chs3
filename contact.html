@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Chopinagar High School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="contact.html">Contact</a>
+    <span class="menu-dot" onclick="toggleMenu()">☰</span>
+    <div class="dropdown" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section>
+    <h2>Get in Touch</h2>
+    <p>Email: info@chopinagarschool.com</p>
+    <p>Phone: +880 XXXXXXXX</p>
+    <p>Address: Chopinagar, Bangladesh</p>
+</section>
+
+<section>
+    <h2>Send a Message</h2>
+    <form>
+        <input type="text" placeholder="Your Name" style="width:100%; padding:10px; margin-bottom:10px; border-radius:5px; border:1px solid #ccc;">
+        <input type="email" placeholder="Your Email" style="width:100%; padding:10px; margin-bottom:10px; border-radius:5px; border:1px solid #ccc;">
+        <textarea placeholder="Your Message" style="width:100%; padding:10px; margin-bottom:10px; border-radius:5px; border:1px solid #ccc;"></textarea>
+        <button style="padding:12px 20px; background:#38bdf8; color:#0f172a; border:none; border-radius:5px; cursor:pointer;">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Chopinagar High School</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    if(menu.style.display === 'flex'){
+        menu.style.display = 'none';
+    } else {
+        menu.style.display = 'flex';
+    }
+}
+</script>
+
+</body>
+</html>
